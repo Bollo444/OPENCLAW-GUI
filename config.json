@@ -1,0 +1,24 @@
+{
+  "bind_address": ":8080",
+  "openclaw_host": "127.0.0.1",
+  "openclaw_port": 5678,
+  "data_dir": "./data",
+  "enable_channels": ["telegram","whatsapp","linkedin","twitter","email","sms","wechat","feishu","slack","discord"],
+  "credentials": {
+    "telegram_token": "",
+    "whatsapp_token": "",
+    "linkedin_token": "",
+    "twitter_token": "",
+    "email_smtp_host": "",
+    "email_smtp_port": 587,
+    "email_username": "",
+    "email_password": "",
+    "sms_twilio_sid": "",
+    "sms_twilio_token": "",
+    "sms_twilio_from": "",
+    "wechat_token": "",
+    "feishu_token": "",
+    "slack_token": "",
+    "discord_token": ""
+  }
+}

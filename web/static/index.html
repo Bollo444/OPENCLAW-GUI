@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw GUI</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤖 OpenClaw GUI</h1>
+            <div class="status">
+                <span id="connection">🔴 Disconnected</span>
+                <span id="channels">Channels: --</span>
+            </div>
+        </header>
+
+        <main>
+            <section class="tabs">
+                <button class="tab active" data-tab="dashboard">Dashboard</button>
+                <button class="tab" data-tab="config">Configure</button>
+            </section>
+
+            <div id="dashboard" class="content active">
+                <div class="card">
+                    <h2>Channel Status</h2>
+                    <div id="channel-list" class="channel-grid"></div>
+                </div>
+                <div class="card">
+                    <h2>Recent Events</h2>
+                    <ul id="events"></ul>
+                </div>
+            </div>
+
+            <div id="config" class="content">
+                <div class="card">
+                    <h2>Configuration</h2>
+                    <form id="config-form">
+                        <div class="form-group">
+                            <label>OpenClaw Host:</label>
+                            <input type="text" name="openclaw_host" placeholder="127.0.0.1" required>
+                        </div>
+                        <div class="form-group">
+                            <label>OpenClaw Port:</label>
+                            <input type="number" name="openclaw_port" placeholder="5678" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Bind Address:</label>
+                            <input type="text" name="bind_address" placeholder=":8080" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Channels (comma separated):</label>
+                            <input type="text" name="enable_channels" placeholder="telegram,whatsapp,email,...">
+                        </div>
+                        <button type="submit" class="btn primary">Save & Reload</button>
+                    </form>
+                </div>
+                <div class="card">
+                    <h2>Channel Credentials</h2>
+                    <div id="credentials-form"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>
